@@ -1,0 +1,1 @@
+![](D:\Users\fmaruri\Documents\Coursera\Exploratory Data Analysis\Project1\plot1.png)
